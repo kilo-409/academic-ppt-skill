@@ -1,0 +1,21 @@
+{
+  "_notice": "示例数据：虚构论文的抽取结果，仅演示 storyline.json 结构，非正式案例。",
+  "paper": {"title": "示例：某合金低温韧性研究（虚构）", "file": "demo_paper.pdf"},
+  "problem": {"text": "某合金在 -40 ℃ 以下韧性骤降的机制不明（虚构）",
+              "source": {"loc": "demo p.1 Abstract", "quote": "低温韧性下降机制仍不清楚"}},
+  "methods": [
+    {"id": "m1", "text": "制备三种晶粒尺寸试样（虚构）", "source": {"loc": "demo p.2 §2.1", "quote": "..."}},
+    {"id": "m2", "text": "-196~25 ℃ 夏比冲击测试（虚构）", "source": {"loc": "demo p.2 §2.2", "quote": "..."}}
+  ],
+  "results": [
+    {"id": "r1", "claim": "细晶试样在 -100 ℃ 保持 45 J 冲击功（虚构示例数字）",
+     "numbers": [{"label": "冲击功", "value": 45, "unit": "J", "condition": "-100 ℃, 细晶"}],
+     "figures": [{"ref": "Fig.3", "caption_topic": "冲击功-温度曲线", "page": 4, "redraw": false}],
+     "source": {"loc": "demo p.4 Fig.3 caption", "quote": "细晶试样在-100 ℃时冲击功为45 J"}}
+  ],
+  "limitations": [{"text": "未覆盖应变速率影响（虚构）", "source": {"loc": "demo p.6", "quote": "..."}}],
+  "conclusion": {"text": "晶粒细化是提升低温韧性的有效途径（虚构）",
+                 "source": {"loc": "demo p.6 Conclusion", "quote": "..."}},
+  "tables": [{"ref": "Table 1", "topic": "试样成分", "page": 3}],
+  "uncertainty": [{"item": "Fig.4 断口照片为位图", "reason": "无法取数", "handling": "仅引用原图"}]
+}

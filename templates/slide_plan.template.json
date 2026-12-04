@@ -1,0 +1,25 @@
+{
+  "_notice": "slide_plan.json 骨架模板。字段语义见 references/slide_design.md；每页 title 是主张式结论，footnote 必须可定位到来源。",
+  "deck": {"audience": "评审|导师|同行", "duration_min": 10, "max_slides": 12, "language": "zh"},
+  "slides": [
+    {"id": "s1", "role": "cover", "title": "论文标题（原文）", "bullets": ["汇报人 / 单位 / 日期"],
+     "figures": [], "speaker_notes": "开场一句话：这项研究解决了什么。",
+     "sources": [{"loc": "paper.pdf p.1 title", "quote": "..."}], "footnote": "来源: paper.pdf 封面"},
+    {"id": "s2", "role": "problem", "title": "主张式标题：领域缺什么、为什么重要", "bullets": ["背景1", "缺口2", "本工作问题3"],
+     "figures": [], "speaker_notes": "...", "sources": [{"loc": "paper.pdf p.1 Abstract", "quote": "..."}],
+     "footnote": "来源: paper.pdf p.1"},
+    {"id": "s3", "role": "method", "title": "方法主线一句话", "bullets": ["步骤1", "步骤2", "步骤3"],
+     "figures": [{"ref": "Fig.1", "mode": "cite_original", "source_page": 3, "placement": "right"}],
+     "speaker_notes": "...", "sources": [{"loc": "paper.pdf p.3 §2", "quote": "..."}],
+     "footnote": "来源: paper.pdf p.3 Fig.1"},
+    {"id": "s4", "role": "result", "title": "核心结果主张（含关键数字与单位）",
+     "bullets": ["证据1（数字+条件）", "证据2", "与基线对比"],
+     "figures": [{"ref": "Fig.2", "mode": "cite_original", "source_page": 5, "placement": "right"}],
+     "speaker_notes": "先讲结论，再讲图中哪条曲线支撑，最后过渡。",
+     "sources": [{"loc": "paper.pdf p.5 Fig.2 caption", "quote": "..."}],
+     "footnote": "来源: paper.pdf p.5 Fig.2; Table 1 p.6"},
+    {"id": "s5", "role": "conclusion", "title": "结论一句话 + 限制", "bullets": ["结论", "限制", "展望"],
+     "figures": [], "speaker_notes": "...", "sources": [{"loc": "paper.pdf p.8 Conclusion", "quote": "..."}],
+     "footnote": "来源: paper.pdf p.8"}
+  ]
+}

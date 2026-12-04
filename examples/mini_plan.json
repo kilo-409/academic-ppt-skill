@@ -1,0 +1,32 @@
+{
+  "_notice": "示例布局：与 mini_storyline.json 配套的演示计划（虚构），非正式案例。",
+  "deck": {"audience": "评审", "duration_min": 5, "max_slides": 5, "language": "zh"},
+  "slides": [
+    {"id": "s1", "role": "cover", "title": "某合金低温韧性研究（虚构示例）",
+     "bullets": ["汇报人：示例 / 2026-12"], "figures": [],
+     "speaker_notes": "开场：本工作关注某合金低温韧性骤降问题。",
+     "sources": [{"loc": "demo p.1", "quote": "..."}], "footnote": "来源: demo_paper.pdf p.1"},
+    {"id": "s2", "role": "problem", "title": "该合金 -40 ℃ 以下韧性骤降，机制不明",
+     "bullets": ["工程应用受低温限制（虚构）", "已有研究未解释韧脆转变（虚构）"],
+     "figures": [], "speaker_notes": "用一页讲清缺口：应用需求 vs 机制空白。",
+     "sources": [{"loc": "demo p.1 Abstract", "quote": "低温韧性下降机制仍不清楚"}],
+     "footnote": "来源: demo_paper.pdf p.1"},
+    {"id": "s3", "role": "method", "title": "三种晶粒尺寸 + 宽温域冲击测试",
+     "bullets": ["制备三种晶粒尺寸试样", "-196~25 ℃ 夏比冲击测试"],
+     "figures": [{"ref": "Fig.1", "mode": "schematic", "source_page": 2, "placement": "right"}],
+     "speaker_notes": "方法只保留理解结果必需的两步。",
+     "sources": [{"loc": "demo p.2 §2.1-2.2", "quote": "..."}],
+     "footnote": "来源: demo_paper.pdf p.2"},
+    {"id": "s4", "role": "result", "title": "细晶试样 -100 ℃ 冲击功保持 45 J",
+     "bullets": ["-100 ℃：45 J（细晶，虚构示例）", "粗晶试样同温降至 12 J（虚构示例）"],
+     "figures": [{"ref": "Fig.3", "mode": "cite_original", "source_page": 4, "placement": "right"}],
+     "speaker_notes": "结论先行：细晶化有效；指向 Fig.3 曲线对比。",
+     "sources": [{"loc": "demo p.4 Fig.3 caption", "quote": "细晶试样在-100 ℃时冲击功为45 J"}],
+     "footnote": "来源: demo_paper.pdf p.4 Fig.3"},
+    {"id": "s5", "role": "conclusion", "title": "晶粒细化可显著提升低温韧性",
+     "bullets": ["结论：细晶化有效（虚构）", "限制：未覆盖应变速率影响", "展望：耦合工艺优化"],
+     "figures": [], "speaker_notes": "收束到结论，主动说明限制。",
+     "sources": [{"loc": "demo p.6 Conclusion", "quote": "..."}],
+     "footnote": "来源: demo_paper.pdf p.6"}
+  ]
+}
